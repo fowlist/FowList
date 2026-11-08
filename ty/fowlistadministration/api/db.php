@@ -1,9 +1,9 @@
 <?php
 
-$host = 'database-5019179349.webspace-host.com';
-$dbname = "dbs15060252";
-$user = 'dbu5616992';
-$pass = 'Shank-Overstay-Audition8';
+$host = '';
+$dbname = "";
+$user = '';
+$pass = '';
 
 $db = new mysqli($host, $user, $pass, $dbname);
 
