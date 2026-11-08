@@ -1,8 +1,8 @@
 <?php
 require "../sqlServerinfo.php"; // Laddar ditt $pdo
 
-$username = 'fowlistadminjatchley'; // <--- ÄNDRA TILL DITT ÖNSKADE ANVÄNDARNAMN
-$password = 'Budget7-Reassign-Urologist-Outshoot'; // <--- ÄNDRA TILL DITT ÖNSKADE LÖSENORD
+$username = ''; // <--- ÄNDRA TILL DITT ÖNSKADE ANVÄNDARNAMN
+$password = ''; // <--- ÄNDRA TILL DITT ÖNSKADE LÖSENORD
 
 // Skapa den säkra krypterade strängen
 $hash = password_hash($password, PASSWORD_BCRYPT);
