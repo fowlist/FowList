@@ -9,25 +9,25 @@ function logConnectionEvent($event) {
     file_put_contents($logFile, $logEntry, FILE_APPEND);
 }
 
-$servername["TY"] = "database-5019179349.webspace-host.com";
-$phpUsername["TY"] = "dbu5616992";
-$phpPassword["TY"] = "Shank-Overstay-Audition8";
-$dbname["TY"] = "dbs15060252";
+$servername["TY"] = "";
+$phpUsername["TY"] = "";
+$phpPassword["TY"] = "";
+$dbname["TY"] = "";
 
-$servername["AT"] = "database-5019179355.webspace-host.com";
-$phpUsername["AT"] = "dbu819053";
-$phpPassword["AT"] = "Disloyal-Unmoving9-Giving";
-$dbname["AT"] = "dbs15060257";
+$servername["AT"] = "";
+$phpUsername["AT"] = "";
+$phpPassword["AT"] = "";
+$dbname["AT"] = "";
 
-$servername["CpC"] = "database-5019179358.webspace-host.com";
-$dbname["CpC"] = "dbs15060259";
-$phpUsername["CpC"] = "dbu3766937";
-$phpPassword["CpC"] = "Stifling-Estate-Uninsured3";
+$servername["CpC"] = "";
+$dbname["CpC"] = "";
+$phpUsername["CpC"] = "";
+$phpPassword["CpC"] = "";
 
-$servernameUserDB = "database-5019179363.webspace-host.com";
-$phpUsernameUserDB = "dbu460697";
-$phpPasswordUserDB = "Uptown-Collector-Swampland7";
-$userDB  = "dbs15060263";
+$servernameUserDB = "";
+$phpUsernameUserDB = "";
+$phpPasswordUserDB = "";
+$userDB  = "";
 
 $parts1 = parse_url($_SERVER['REQUEST_URI']);
 $query1 = [];
